@@ -1,0 +1,26 @@
+[
+ {
+  "id": "bastard-mod",
+  "title": "Bastard MOD (v2, final)",
+  "author": "Bramage (also posted as Brand-X and Dain Bramage), leader of the clan Bramage's Bastards (B^B)",
+  "era": "~Nov 1999 – mid 2000",
+  "note": "Server mod run on the clan's server Bramage's Nightmare. No copy is known to survive: the clan site's files page offered bstdmod2.ZIP, Bastard MOD version 2, described as the final release, but the Wayback Machine did not save the file. What is known comes from Usenet. In Nov 1999 Bramage, who was signing his posts with Bastard MOD at the time, called a 4-barrel shotgun his newest creation. His clanmate (B^B)Oracle praised the mod's BOOM GUN and its acceleration devices for reaching the enemy base fast, and complained that snipers could carry a railgun. By July 2000 Bramage had moved his servers to Renegades Classic and Duel, and he later joined the Acts of Sedition development team. In 2004 he called it a mod that \"wasnt the greatest but hey I did it\". If you have bstdmod2.ZIP, its scripts would document the weapons.",
+  "links": [
+   ["All these mods... (Usenet, Nov 1999: 4-barrel shotgun, BOOM GUN)", "https://groups.google.com/g/alt.games.starsiege.tribes/c/w0jznmxo0KI"],
+   ["Skiing and scripts (Usenet, Jan 2000: server and mod signature)", "https://groups.google.com/g/alt.games.starsiege.tribes/c/gq1h9EpcyVk"],
+   ["HEY BRAMAGE (Usenet, Jul 2000: servers moved to other mods)", "https://groups.google.com/g/alt.games.starsiege.tribes/c/-INSbKlez7Y"],
+   ["Roll Call of older members (Usenet, Jun 2004: Bramage on making it)", "https://groups.google.com/g/alt.games.starsiege.tribes/c/Q3dci1RV2L4"],
+   ["bastardclan.com files page (Wayback Machine, Jan 2001: bstdmod2.ZIP)", "https://web.archive.org/web/20010128090800/http://www.bastardclan.com/files.html"]
+  ]
+ },
+ {
+  "id": "shifter-tg",
+  "title": "Shifter_TG",
+  "author": "Author unknown; run on the TopGuns clan servers",
+  "era": "Unknown",
+  "note": "A Shifter variant run on the TopGuns clan servers. It is not in the Tribes Asset Store or Krogoth's File Library, so its changes from Shifter are unknown. If you have its scripts, they can be documented properly.",
+  "links": [
+   ["Yukichigai (author of Shifter_v1Y), Discord, Dec 2026", ""]
+  ]
+ }
+]

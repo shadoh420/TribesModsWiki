@@ -1,0 +1,1 @@
+#### Make sure the server manager exists#if focusServerfocusClientsimTreeCreate ServerTree MainWindow serversimTreeAddSet ServerTree managerendif# Client manager always exists#simTreeCreate ClientTree MainWindowsimTreeAddSet ClientTree manager
