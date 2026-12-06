@@ -898,7 +898,7 @@
  {
   "id": "shifter-2k5",
   "title": "Shifter 2K5 (v0.6 Beta)",
-  "author": "ParoXsitiC (derived from Shifter K by KiLL(-) & enV.3zer0, and Shifter v1G by GreyFlcn; 2004–2005)",
+  "author": "ParoXsitiC (derived from Shifter K by KiLL(--) & enV.3zer0, and Shifter v1G by GreyFlcn; 2004–2005)",
   "era": "2004-2005",
   "launch": "-mod Shifter2k5",
   "category": "Flagships & The Big Three"
@@ -914,7 +914,7 @@
  {
   "id": "shifter-renegades",
   "title": "Shifter Renegades",
-  "author": "Renegades & Shifter Community Modders (~2001-2002)",
+  "author": "Yukichigai (Renegades 3.5 plus Shifter's Spawn Favorites, Spawn Random and Save Profile)",
   "era": "~2001-2002",
   "launch": "-mod ShifterRenegades",
   "category": "Flagships & The Big Three"
@@ -946,9 +946,17 @@
  {
   "id": "shifter-xtreme",
   "title": "Shifter Xtreme (ShifterXtreme)",
-  "author": "Xtreme Modding Crew (~2002)",
-  "era": "~2002",
+  "author": "Yukichigai (his first mod, a.k.a. Shifter_v1Xtreme; built on Shifter v1 7-30-00b; scripts dated 2002-01-12)",
+  "era": "Jan 2002",
   "launch": "-mod ShifterXtreme",
+  "category": "Flagships & The Big Three"
+ },
+ {
+  "id": "shifter-gtc",
+  "title": "Shifter GTC (01-22-2003)",
+  "author": "|LGS| Gonzo T.C.",
+  "era": "Jan 2003",
+  "launch": "",
   "category": "Flagships & The Big Three"
  },
  {
@@ -1498,7 +1506,7 @@
  {
   "id": "shifter-k",
   "title": "ShifterK (10-30-2003)",
-  "author": "KiLL(-) & enV.3zer0 (based on Shifter v1G)",
+  "author": "KiLL(--) & enV.3zer0 (based on Shifter v1G)",
   "era": "Aug-Oct 2003",
   "launch": "-mod shifter",
   "category": "Flagships & The Big Three"
